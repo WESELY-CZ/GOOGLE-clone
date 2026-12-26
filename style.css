@@ -1,3 +1,8 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
 p {
     font-size: 14px;
     font-family: "Roboto", Arial, sans-serif;
@@ -7,24 +12,36 @@ p {
     cursor: pointer;
 }
 .nav-left {
-    margin-top: -5px; 
-    display: flex; 
+    display: flex;
+    height: 40px;
+    margin-left: 20px;
+    align-items: center;
     gap: 20px; 
     list-style-type: none;
 }
 .nav-right {
-    display: flex; 
+    display: flex;
     gap: 20px; 
+    align-items: center;
     list-style-type: none;
+    margin-right: 10px;
 }
 .nav {
+    width: 100%;
+    margin-top: 20px;
     display: flex;
     justify-content: space-between; 
-    align-items: center
+    align-items: flex-end
 }
 .signin {
-    width: 86px; 
-    display: inline-block; 
+    padding: 0 24px;
+    width: 85px;
+    height: 40px; 
+    display: inline-flex;
+    white-space: nowrap;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
     background-color: #0b57d0;
     color: white; 
     border-radius: 9999px; 
@@ -32,17 +49,16 @@ p {
     text-align: center;
 }
 .big-logo {
-    width: 272px; 
-    height: 92px; 
-    margin-left: 810px; 
-    margin-top: 200px; 
-    margin-right: 1082px; 
-    margin-bottom: 350px
+    width: 272px;
+    height: 100%;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 200px;
 }
 .dots {
-    margin-top: 2px; 
     width: 40px; 
-    height: 40px; 
+    height: 40px;
     background-image: url(nine-dots.png);
     background-size: contain; 
     background-repeat: no-repeat;
@@ -51,4 +67,20 @@ p {
 .dots:hover {
     cursor: pointer;
     background-image: url(nine-dots-bg.png);
+}
+.search {
+    width: 690px;
+    height: 50px;
+    display: block;
+    margin: 28px auto 0 auto;
+    padding: 0 46px;
+    font-size: 16px;
+    border: 1px solid #dfe1e5;
+    border-radius: 24px;
+    outline: none;
+    background-size: 20px  20px;
+    background-repeat: no-repeat;
+    background-position: 16px center;
+    background-image: url(search.png);
+    
 }
