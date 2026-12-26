@@ -1,9 +1,54 @@
-.dots {margin-top: 12px; width: 20px; height: 20px;}
-.dots:hover {cursor: pointer; background-color: #E2E3E3; padding: 60 60 60px; border-radius: 50%}
-p {font-size: 14px; font-family: "Roboto", Arial, sans-serif;}
-.s:hover {text-decoration: underline; cursor: pointer;}
-.nav-left {margin-left: 1px; margin-top: 1px; display: flex; gap: 20px; list-style-type: none;}
-.nav-right {margin-right: 25px; display: flex; gap: 20px; list-style-type: none;}
-.nav {display: flex; justify-content: space-between; align-items: center}
-.signin {width: 86px; display: inline-block; background-color: #0b57d0; color: white; border-radius: 9999px; text-decoration: none; text-align: center;}
-.big-logo {width: 272px; height: 92px; margin-left: 810px; margin-top: 200px; margin-right: 1082px; margin-bottom: 350px}
+p {
+    font-size: 14px;
+    font-family: "Roboto", Arial, sans-serif;
+}
+.s:hover {
+    text-decoration: underline; 
+    cursor: pointer;
+}
+.nav-left {
+    margin-top: -5px; 
+    display: flex; 
+    gap: 20px; 
+    list-style-type: none;
+}
+.nav-right {
+    display: flex; 
+    gap: 20px; 
+    list-style-type: none;
+}
+.nav {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center
+}
+.signin {
+    width: 86px; 
+    display: inline-block; 
+    background-color: #0b57d0;
+    color: white; 
+    border-radius: 9999px; 
+    text-decoration: none; 
+    text-align: center;
+}
+.big-logo {
+    width: 272px; 
+    height: 92px; 
+    margin-left: 810px; 
+    margin-top: 200px; 
+    margin-right: 1082px; 
+    margin-bottom: 350px
+}
+.dots {
+    margin-top: 2px; 
+    width: 40px; 
+    height: 40px; 
+    background-image: url(nine-dots.png);
+    background-size: contain; 
+    background-repeat: no-repeat;
+    background-position: center;
+}
+.dots:hover {
+    cursor: pointer;
+    background-image: url(nine-dots-bg.png);
+}
