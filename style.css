@@ -160,3 +160,6 @@ html, body{
 footer{
     margin-top: auto;
 }
+.warning{
+    font-size: 14px;
+}
