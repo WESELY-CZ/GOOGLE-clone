@@ -2,6 +2,7 @@
   box-sizing: border-box;
   margin: 0;
   padding: 0;
+  font-family: "roboto", Arial, sans-serif ;
 }
 p {
     font-size: 14px;
@@ -48,6 +49,10 @@ p {
     text-decoration: none; 
     text-align: center;
 }
+.signin:hover{
+    cursor: pointer;
+    box-shadow: 0 0 2px #505454;
+}
 .big-logo {
     width: 272px;
     height: 100%;
@@ -80,7 +85,31 @@ p {
     outline: none;
     background-size: 20px  20px;
     background-repeat: no-repeat;
-    background-position: 16px center;
-    background-image: url(search.png);
+    background-position: 16px center, 654px center;
+    background-image: url(search.png), url(mic.png);
     
+}
+.search:hover{
+    cursor: pointer;
+    box-shadow: 0 0 2px #505454;
+}
+.button{
+    background-color: #f8f9fA;
+    padding: 0px 16px;
+    margin: 11px 4px;
+    border-radius: 5px;
+    font-size: 14px;
+    border-color: #f8f9fA;
+    block-size: 36px;
+    color: #65696a;
+    border-style: solid;
+}
+.button:hover{
+    cursor: pointer;
+    box-shadow: 0 0 2px #505454;
+}
+.podsearch{
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
 }
